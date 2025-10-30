@@ -1,0 +1,1 @@
+# trial-division-method
